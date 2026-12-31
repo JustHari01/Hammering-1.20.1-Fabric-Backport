@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.github.command17.hammering.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [
+    "client.LevelRendererMixin"
+  ],
+  "mixins": [
+    "EnchantmentFilter"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

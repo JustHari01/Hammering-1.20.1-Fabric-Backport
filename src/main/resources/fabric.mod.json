@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "hammering",
+  "version": "${version}",
+  "name": "Hammering (UNOFFICIAL)",
+  "description": "Multi-tools with enchantable area mining.",
+  "authors": [
+    "Command17"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Hammering-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/hammering/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.github.command17.hammering.Hammering"
+    ]
+  },
+  "mixins": [
+    "hammering.mixins.json"
+  ],
+  "depends": {
+    "java": ">=17",
+    "minecraft": "1.20.1",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*"
+  }
+}
